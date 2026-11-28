@@ -10,7 +10,7 @@
 
 | Project | Description |
 |---------|-------------|
-| [AI penetration testing platform for LLM applications](https://github.com/capture0x/redwitness) | AI penetration testing platform for LLM app |
+| [AI penetration testing platform for LLM apps](https://github.com/capture0x/redwitness) | AI penetration testing platform for LLM apps |
 | [AD Attack Tool-Agent](https://github.com/capture0x/AdStrike/) | AD Attack & Agent toolkit |
 | [Active Directory Attack-Agent](https://github.com/capture0x/AdAgent) | AI-powered Active Directory attack Agent |
 | [ConfirmEsc](https://github.com/capture0x/confirmesc) | Confirm-based Linux privilege-escalation & root-shell toolkit |
